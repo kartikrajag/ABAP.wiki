@@ -1,3 +1,21 @@
+# [SAPConnect](https://help.sap.com/doc/saphelp_nw73ehp1/7.31.19/en-us/4a/25a64d08a81c67e10000000a42189c/frameset.htm)
+SAPconnect offers a uniform interface for external communication that supports sending using telecommunication services such as fax, text messaging (pager/SMS), and e-mails.
+
+SAPconnect provides a direct connection to the Internet through the SMTP plug-in of the SAP Web Application Server. This enables you to send and receive e-mails, faxes, and text messages (pager/SMS) directly, without having to use additional external communication systems. For more information, see [SMTP Configuration Guide](https://help.sap.com/doc/saphelp_nw73ehp1/7.31.19/en-us/49/e5e6a986420896e10000000a421937/content.htm).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 RSCONN01
 
 ![image](https://user-images.githubusercontent.com/12990241/223878336-a8798453-2678-4cbd-86c2-43f10a697f95.png)
@@ -29,4 +47,4 @@ I had faced a similar requirement and I had to do some code changes to achieve i
 2) Put in a check to see if the logical system value retrieved belong to a production or a non- production system.
 3) Depending on the logical system, you can change the e-mail id of the receiver to a test id or end user's email id.
 --------------------------
-Tags: email | Outlook | SOST | SCOT | Pause emails in SAP | RSCONN01 | 
+Tags: email | Outlook | SOST | SCOT | Pause emails in SAP | RSCONN01 | Email Handling in test Environment |How to restrict flow of mails for certain set of users from SAP system in SOST ||Email is not triggering in the SOST
