@@ -48,3 +48,51 @@ I had faced a similar requirement and I had to do some code changes to achieve i
 3) Depending on the logical system, you can change the e-mail id of the receiver to a test id or end user's email id.
 --------------------------
 Tags: email | Outlook | SOST | SCOT | Pause emails in SAP | RSCONN01 | Email Handling in test Environment |How to restrict flow of mails for certain set of users from SAP system in SOST ||Email is not triggering in the SOST
+--------------------------------
+In short, if Basis could stop all jobs that execute program RSCONN01 in DEV & QA and turn on SMTP node, 
+development team can test email functionality on their own.
+
+Job SAPCONNECT* ….in our case is the one which sends the emails, faxes & text messages out of SAP into the world of internet based on the node active.
+Without above job the emails sits in SOST queue, until we physically delete or through a job.
+-----------------------------
+Testing email functionality in non-prod (DEV & QA) is taking more time and coordination, I wanted to see, Is there any opportunity to simplify and make it easy.
+
+1.	Was there any reason to schedule “SAPCONNECT INT  SEND 000” and “ALL SEND 200” in QE5? 
+2.	We are not going send emails (for business purpose) from QE5, what is the impact if we stop these both jobs in QE5? 
+3.	So that users can trigger SELECTIVE emails on ad-hoc basis (only authorized users with proper authorization) or with proper training.
+ 
+![image](https://user-images.githubusercontent.com/12990241/223903789-346d9fe5-ae53-409d-993c-d0fcf8bff6bb.png)
+
+4.	In DEV (DE5) is there any job running with other name by using same program RSCONN01? If no job exists;
+5.	Why can’t we activate SMTP node in DE5 ? so that testers can test functionality around email in DEV. 
+
+
+
+Background and Technical Details for above questions:
+
+
+1.	For email testing in non-prod, schedule meetings with basis.
+ 
+2.	Send Processes
+ 
+![image](https://user-images.githubusercontent.com/12990241/223903696-ec531072-6c9c-4aec-9384-c121d8bcb5b7.png)
+
+3.	DE5 & QE5 SCOT Config
+ 
+![image](https://user-images.githubusercontent.com/12990241/223903722-926e06dd-f51c-484a-bec0-eb48a0880e92.png)
+
+4.	How to send emails manually; which does the same function the backgrounds above doing.
+ 
+![image](https://user-images.githubusercontent.com/12990241/223903739-9a19ed4f-68c9-4b56-a39e-65889c917778.png)
+
+
+
+Thanks
+-----------------------------
+
+
+
+
+
+
+
